@@ -12,7 +12,7 @@ Ein Musik-Rhythmusspiel und Lyrics-Tipptrainer als installierbare Web-App. Öffn
 4. **Haltenote**: Taste gedrückt halten, bis das Ende der Note die Linie erreicht. **Slide**: Ausgangstaste halten, ungefähr in der Mitte zusätzlich die markierte Nachbartaste drücken, dann auf dieser bis zum Ende halten.
 5. Nach dem Song erscheinen Rang, erreichte und maximale Punkte, Genauigkeit, Combo sowie Treffer-, Hold- und Slide-Werte.
 
-**Tutorial spielen** funktioniert ohne Song. Die drei Übungen zeigen Tap auf A, Halten auf S und Slide von D nach F. Die Spur leuchtet jeweils auf; bei einem Slide wechselt das Licht zur Zieltaste. Die Übungen funktionieren mit Tastatur und mit den Schaltflächen unter dem Spielfeld.
+**Tutorial spielen** funktioniert ohne Song. Sieben fallende Noten üben Treffer, Halten und Slides mit echten Trefferfenstern. Die Spur leuchtet jeweils auf; bei einem Slide wandert das Licht zur Zieltaste. Die Übungen funktionieren mit Tastatur und den Schaltflächen unter dem Spielfeld, auch auf Handy und iPad.
 
 Der Song-Balken zeigt die **Wiedergabezeit**. Punkte gegen die mögliche Maximalpunktzahl stehen separat in der Statistik. Im Visualizer kannst du zwischen Wellenlinie, Neon-Balken und Orbit wechseln.
 
