@@ -12,11 +12,13 @@ Ein Musik-Rhythmusspiel und Lyrics-Tipptrainer als installierbare Web-App. Öffn
 4. **Haltenote**: Taste gedrückt halten, bis das Ende der Note die Linie erreicht. **Slide**: Ausgangstaste halten, ungefähr in der Mitte zusätzlich die markierte Nachbartaste drücken, dann auf dieser bis zum Ende halten.
 5. Nach dem Song erscheinen Rang, erreichte und maximale Punkte, Genauigkeit, Combo sowie Treffer-, Hold- und Slide-Werte.
 
+**Tutorial spielen** funktioniert ohne Song. Die drei Übungen zeigen Tap auf A, Halten auf S und Slide von D nach F. Die Spur leuchtet jeweils auf; bei einem Slide wechselt das Licht zur Zieltaste. Die Übungen funktionieren mit Tastatur und mit den Schaltflächen unter dem Spielfeld.
+
 Der Song-Balken zeigt die **Wiedergabezeit**. Punkte gegen die mögliche Maximalpunktzahl stehen separat in der Statistik. Im Visualizer kannst du zwischen Wellenlinie, Neon-Balken und Orbit wechseln.
 
 ## Lyrics tippen
 
-Wechsle zu **Lyrics tippen**. Du kannst Songtitel und Künstler von Hand ändern oder mit **↔ Tauschen** wechseln. **Lyrics suchen** fragt [LRCLIB](https://lrclib.net/) ab. Über **Lyrics bearbeiten** kannst du eigenen Text einfügen. Für zeitlich mitlaufende Zeilen nutze LRC-Zeitmarken wie `[01:23.45]`. Beim Tippen zählen richtige Zeichen, Combo und Genauigkeit. Die Lieddatei bleibt lokal; für die Online-Suche werden der eingegebene Titel und Künstler an LRCLIB übertragen.
+Wechsle zu **Lyrics tippen**. Du kannst Songtitel und Künstler von Hand ändern oder mit **↔ Tauschen** wechseln. **Lyrics suchen** fragt [LRCLIB](https://lrclib.net/) ab. Über **Lyrics bearbeiten** kannst du eigenen Text einfügen. Für zeitlich mitlaufende Zeilen nutze LRC-Zeitmarken wie `[01:23.45]`. **Musik abspielen** startet die zuvor geöffnete lokale Datei; Tempo und Liedposition lassen sich darunter einstellen. Klicke eine zeitmarkierte Zeile oder **Nächste Zeile**, um Audio und Übungszeile gemeinsam dorthin zu versetzen. Zeilen ohne Zeitmarke können keine Songposition bestimmen. Beim Tippen zählen richtige Zeichen, Combo und Genauigkeit. Die Lieddatei bleibt lokal; für die Online-Suche werden der eingegebene Titel und Künstler an LRCLIB übertragen.
 
 ## Als App installieren
 
